@@ -1,1 +1,3 @@
-# Model-informed drug development, clinical pharmacology, pharmacometrics
+# 
+
+Thoughts on drug development as a Quantitative Pharmacologist
